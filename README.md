@@ -58,3 +58,11 @@ burn_2009_state.json   wallet.dat   *.xprv   *.wif   *.pem   *.key
 ---
 
 <sub>© 2026 MR.BASSAM ALI ALBAHDI — MIT License — هذا الملف موثَّق ومُدار تحت مسؤولية المالك المذكور أعلاه.</sub>
+
+---
+
+## توثيق النصوص المخفية والملكية — BASSAM ALI ALNAHDI (BASSAMNSL88)
+
+- المالك والمشرف الوحيد: **BASSAM ALI ALNAHDI (BASSAMNSL88)** — https://github.com/bassamnsl88 — bassamnsl88@gmail.com
+- الترخيص: MIT (LICENSE).
+- كل نص مخفي خلف نص ظاهر في هذا المستودع موثّق في [HIDDEN_LAYERS.md](HIDDEN_LAYERS.md) (وهو ملف تعريفي: لا توجد فيه نصوص HTML/CSS مخفية).
